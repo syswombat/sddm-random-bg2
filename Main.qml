@@ -40,6 +40,7 @@ Pane {
     palette.window: "#444"
 
     font.family: config.Font
+    font.weight: config.FontWeight
     font.pointSize: config.FontSize !== "" ? config.FontSize : parseInt(height / 80)
     focus: true
 
